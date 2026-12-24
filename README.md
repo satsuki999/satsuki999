@@ -23,7 +23,7 @@ TypeScript, Python, Postgres. If it gets repetitive, I automate it.
 | **LaundryPilot** | private · laundry SaaS run by 8 AI agents over MCP |
 | **Mining GEM** | private · X virality vs market cap memecoin radar |
 | **[Ember Casino](https://github.com/satsuki999/ember-casino)** | social casino web app · TypeScript |
-| **[Magnolia](https://github.com/satsuki999/magnolia)** | desktop browser in C# / CefSharp |
+| **[Magnolia](https://github.com/satsuki999/magnolia)** | AI-powered OSINT & financial intelligence workspace|
 
 <div align="center">
 
